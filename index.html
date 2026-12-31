@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asthma / COPD ER และ OPD</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f5;--card:#fff;--ink:#102a33;--mut:#526a73;--line:#ccdade;--acc:#086b78;--g:#d8efdf;--y:#fbeeba;--o:#fdd9b5;--r:#f8c4c0;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0c191e;--card:#14262d;--ink:#e5f0f2;--mut:#9db5bc;--line:#2c454e;--acc:#63c5d1;--g:#173f2a;--y:#4a3f0c;--o:#57300f;--r:#5c201e;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'IBM Plex Sans Thai',sans-serif}
+main{max-width:1000px;margin:auto;padding:16px}h1{font-size:1.5rem;margin:0}h2{font-size:1.1rem;margin:0 0 8px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}button{font:inherit;padding:8px 14px;border:1px solid var(--acc);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--acc);color:var(--bg);font-weight:700}
+.grid{display:grid;grid-template-columns:2fr 3fr;gap:14px;align-items:start}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+label{display:block;margin:6px 0}input[type=number],select{font:inherit;width:100%;padding:6px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+.band{padding:12px 14px;border-radius:8px;font-weight:700;font-size:1.2rem;margin-bottom:10px}.g{background:var(--g)}.y{background:var(--y)}.o{background:var(--o)}.r{background:var(--r)}
+ul{padding-left:20px;margin:4px 0 12px}h3{font-size:1rem;margin:10px 0 2px;color:var(--acc)}small{color:var(--mut)}table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{border:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}.x{overflow-x:auto}a{color:var(--acc)}
+</style></head><body><main>
+<h1>ตัวช่วยดูแล Asthma และ COPD</h1>
+<small>สำหรับบุคลากรทางการแพทย์ ใช้กับผู้ใหญ่ (Asthma รวมอายุ ≥12 ปี) ไม่ใช้แทนดุลยพินิจแพทย์ อ้างอิง GINA 2026 และ GOLD 2027</small>
+<nav id="nav"></nav>
+<div class="grid"><section id="in"></section><section id="out" aria-live="polite"></section></div>
+<section id="steps" class="x"><h2>Step 1–5 คืออะไร (Asthma อายุ ≥12 ปี)</h2>
+<p>Step คือระดับความเข้มของการรักษาตาม GINA เลขยิ่งสูงยายิ่งมาก ไม่ใช่ระดับความรุนแรงของการกำเริบใน ER ปรับขึ้นเมื่อคุมอาการไม่ได้ และปรับลงเมื่อคุมได้ดีต่อเนื่อง ≥3 เดือน</p>
+<table><tr><th>Step</th><th>เหมาะกับ (เมื่อเริ่มรักษา)</th><th>Track 1 (แนะนำ)</th><th>Track 2 (ทางเลือก)</th></tr>
+<tr><th>1</th><td>อาการนาน ๆ ครั้ง</td><td rowspan="2">ICS-formoterol (Symbicort) พ่นเมื่อมีอาการเท่านั้น (AIR)</td><td>ICS พ่นทุกครั้งที่ใช้ SABA หรือ ICS-SABA เมื่อมีอาการ</td></tr>
+<tr><th>2</th><td>มีอาการบ้าง แต่ไม่ถึงเกณฑ์ Step 3</td><td>ICS ขนาดต่ำ (Pulmicort) ทุกวัน + reliever</td></tr>
+<tr><th>3</th><td>อาการเกือบทุกวัน หรือตื่นกลางคืน ≥1 ครั้ง/สัปดาห์</td><td>MART ขนาดต่ำ: พ่นประจำ + พ่นเพิ่มเมื่อมีอาการ ด้วยยาตัวเดียวกัน</td><td>ICS-LABA ขนาดต่ำ + reliever</td></tr>
+<tr><th>4</th><td>อาการทุกวันร่วมกับสมรรถภาพปอดต่ำ หรือเพิ่งกำเริบรุนแรง</td><td>MART ขนาดกลาง</td><td>ICS-LABA ขนาดกลาง + reliever</td></tr>
+<tr><th>5</th><td>ยังคุมไม่ได้หรือกำเริบแม้ใช้ Step 4</td><td colspan="2">ส่งต่อผู้เชี่ยวชาญ เพิ่ม LAMA (Spiriva) พิจารณา ICS ขนาดสูงและ biologics</td></tr></table>
+<p><small>COPD ไม่ใช้ Step แต่ใช้กลุ่ม GOLD: A = อาการน้อย ไม่กำเริบ, B = อาการมาก (mMRC ≥2 หรือ CAT ≥10) ไม่กำเริบ, E = กำเริบ moderate/severe ≥1 ครั้งใน 1 ปี</small></p></section>
+<section class="x"><h2>ชื่อสามัญและชื่อการค้า</h2><table><tr><th>ชื่อสามัญ</th><th>ชื่อการค้า</th></tr><tr><td>Salbutamol (SABA)</td><td>Ventolin</td></tr><tr><td>Ipratropium (SAMA)</td><td>Atrovent</td></tr><tr><td>Salbutamol + ipratropium</td><td>Combivent (NB 1 unit dose = salbutamol 2.5 mg + ipratropium 0.5 mg)</td></tr><tr><td>Fenoterol + ipratropium</td><td>Berodual (GINA ไม่แนะนำ fenoterol)</td></tr><tr><td>Budesonide (ICS)</td><td>Pulmicort</td></tr><tr><td>Budesonide-formoterol</td><td>Symbicort</td></tr><tr><td>Beclometasone-formoterol</td><td>Foster</td></tr><tr><td>Fluticasone-salmeterol</td><td>Seretide</td></tr><tr><td>Fluticasone furoate-vilanterol</td><td>Relvar</td></tr><tr><td>Tiotropium (LAMA)</td><td>Spiriva</td></tr><tr><td>Tiotropium-olodaterol</td><td>Spiolto</td></tr><tr><td>Umeclidinium-vilanterol</td><td>Anoro</td></tr><tr><td>Indacaterol-glycopyrronium</td><td>Ultibro</td></tr><tr><td>FF-umeclidinium-vilanterol</td><td>Trelegy</td></tr><tr><td>Beclometasone-formoterol-glycopyrronium</td><td>Trimbow</td></tr><tr><td>Roflumilast</td><td>Daxas</td></tr><tr><td>Azithromycin</td><td>Zithromax</td></tr><tr><td>Mepolizumab</td><td>Nucala</td></tr><tr><td>Dupilumab</td><td>Dupixent</td></tr></table><small>เป็นตัวอย่างชื่อการค้า ความแรง อุปกรณ์ และการมีจำหน่ายต่างกันได้ ตรวจกับบัญชียาของโรงพยาบาล</small></section>
+<section><h2>เอกสารอ้างอิง</h2><ul>
+<li><a href="https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf">GINA 2026 Summary Guide</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13808754/">GINA 2026 Executive summary (AJRCCM)</a></li>
+<li><a href="https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf">GOLD Report 2027</a></li></ul>
+<small>เกณฑ์บางข้อเป็นการสรุปย่อ ควรตรวจกับเอกสารต้นฉบับ แนวทางโรงพยาบาล และบัญชียาก่อนใช้จริง ไม่มีการบันทึกข้อมูลผู้ป่วย</small></section>
+</main><script>
+let d='asthma',s='er';const $=i=>document.getElementById(i);
+const N=(id,t)=>`<label>${t}<input type="number" step="any" min="0" id="${id}"></label>`;
+const C=(id,t)=>`<label><input type="checkbox" id="${id}"> ${t}</label>`;
+const S=(id,t,o)=>`<label>${t}<select id="${id}">${o.map((x,i)=>`<option value="${i}">${x}</option>`).join('')}</select></label>`;
+const v=i=>$(i)&&$(i).value!==''?+$(i).value:null, c=i=>!!($(i)&&$(i).checked);
+const B=(k,t)=>`<div class="band ${k}">${t}</div>`, L=(h,a)=>`<h3>${h}</h3><ul>${a.filter(Boolean).map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const gt=(x,n)=>x!==null&&x>n, lt=(x,n)=>x!==null&&x<n;
+
+const forms={
+asthmaer:'<h2>ประเมินแรกรับ</h2>'+C('life','ซึม สับสน silent chest เขียว หรือใกล้หยุดหายใจ')+C('ana','มีลักษณะ anaphylaxis ร่วม')+S('talk','การพูด',['ยังไม่ประเมิน','เป็นประโยค','เป็นวลี','เป็นคำ ๆ'])+C('acc','ใช้ accessory muscles')+N('spo','SpO₂ room air (%)')+N('rr','RR (/นาที)')+N('hr','HR (/นาที)')+N('pef','PEF หรือ FEV1 (% predicted/best)')+'<h2>ประเมินซ้ำหลังรักษา</h2>'+N('pef2','PEF หลังรักษา (%)')+N('spo2','SpO₂ หลังรักษา room air (%)')+C('better','อาการดีขึ้นชัดเจน'),
+copder:'<h2>Rome severity</h2>'+N('vas','Dyspnea VAS (0–10)')+N('rr','RR (/นาที)')+N('hr','HR (/นาที)')+N('spo','SpO₂ room air หรือ O₂ เดิม (%)')+C('drop','SpO₂ ลดจากเดิม >3%')+N('crp','CRP (mg/L)')+N('ph','ABG pH')+N('co2','PaCO₂ (mmHg)')+'<h2>ข้อบ่งชี้อื่น</h2>'+C('pur','เสมหะเป็นหนองมากขึ้น')+C('vol','ปริมาณเสมหะเพิ่ม หรือเหนื่อยเพิ่ม')+C('arrest','หยุดหายใจ / hemodynamic ไม่คงที่ / ซึมมาก'),
+asthmaopd:'<h2>อาการใน 4 สัปดาห์</h2>'+C('q1','อาการกลางวัน >2 ครั้ง/สัปดาห์')+C('q2','ตื่นกลางคืนจากหอบ')+C('q3','ใช้ SABA reliever >2 ครั้ง/สัปดาห์ (ไม่นับ ICS-formoterol)')+C('q4','จำกัดกิจกรรม')+S('step','ยาปัจจุบัน',['ยังไม่เคยได้ controller','Step 1','Step 2','Step 3','Step 4','Step 5'])+N('ex','Exacerbation ที่ใช้ OCS ใน 12 เดือน')+C('tech','ตรวจแล้ว: พ่นยาถูกเทคนิคและใช้สม่ำเสมอ')+C('stable','คุมได้ต่อเนื่อง ≥3 เดือน'),
+copdopd:'<h2>ประเมิน</h2>'+N('mmrc','mMRC (0–4)')+N('cat','CAT / CAAT (0–40)')+N('ex','Moderate/severe exacerbation ใน 1 ปี')+N('eos','Blood eosinophil (cells/µL)')+S('cur','ยาปัจจุบัน',['ยังไม่เคยรักษา','LAMA หรือ LABA เดี่ยว','LABA + LAMA','LABA + ICS','LABA + LAMA + ICS'])+N('fev','FEV1 (% predicted)')+C('cb','Chronic bronchitis')+C('asth','มีประวัติหรือลักษณะ asthma ร่วม')+N('spo','SpO₂ ขณะพัก (%)')};
+
+const calc={
+asthmaer(){
+const sp=v('spo'),p=v('pef'),t=v('talk');let k;
+if(c('life'))k=3;else if(t===3||lt(sp,92)||gt(v('rr'),30)||gt(v('hr'),120)||(p!==null&&p<=50))k=2;
+else if(t===2||c('acc')||(p!==null&&p<=70))k=1;else if(t===1&&sp!==null)k=0;
+else return B('y','ข้อมูลยังไม่พอจัดความรุนแรง')+'<p>กรอกอย่างน้อยการพูดและ SpO₂ หากดูป่วยหนักให้รักษาทันที</p>';
+const dose=[['salbutamol MDI + spacer 4 puffs (100 µg/puff) หรือ budesonide-formoterol 160/4.5 2 puffs','ประเมินการตอบสนอง แล้วให้ซ้ำเมื่อจำเป็น'],
+['salbutamol 4–6 puffs + spacer หรือ NB 2.5 mg','ipratropium 4 puffs (20 µg/puff) หรือ NB 0.25 mg','ให้ซ้ำได้ถึง 3 ครั้ง ห่างกัน 20–30 นาที หากจำเป็น'],
+['salbutamol 6–10 puffs + spacer หรือ NB 5 mg','ipratropium 4 puffs หรือ NB 0.25 mg สูงสุด 3 ครั้ง ทุก 20–30 นาที','พิจารณา MgSO₄ 2 g IV ใน 20 นาที หากตอบสนองไม่พอ'],
+['NB salbutamol + ipratropium ทันที','เตรียม airway ปรึกษา ICU / วิสัญญี','IV access, MgSO₄ 2 g IV, ABG และ CXR']][k];
+let h=B('gyor'[k],['Mild','Moderate','Severe','Life-threatening'][k]+' exacerbation');
+if(c('ana'))h+=B('r','ให้ adrenaline IM 0.5 mg (1 mg/mL) ก่อน แล้วรักษาหอบต่อทันที');
+h+=L('Bronchodilator',dose)+L('ยาและออกซิเจน',[k?'Prednisolone 40–50 mg กินทันที (ภายใน 1 ชม.) รวม 5–7 วัน หากกินไม่ได้ให้ IV corticosteroid':'ยังไม่จำเป็นต้องให้ systemic steroid ทุกราย','O₂ เมื่อ SpO₂ <92% เป้าหมาย 92–95%','ไม่ให้ antibiotics หรือ CXR เป็น routine','เฝ้าระวัง SABA toxicity: ใจสั่น, K ต่ำ, lactic acidosis']);
+const p2=v('pef2'),s2=v('spo2');
+if(p2!==null||s2!==null){
+const bad=lt(p2,50)||lt(s2,92);const good=!bad&&c('better')&&p2!==null&&p2>=70&&s2!==null;
+h+=bad?B('r','ตอบสนองไม่ดี: เพิ่มการรักษา admit หรือปรึกษา ICU'):good?B('g','ตอบสนองดี: พิจารณาจำหน่าย'):B('y','ตอบสนองบางส่วนหรือข้อมูลไม่ครบ: รักษาต่อ ประเมินซ้ำทุก 1 ชม.')}
+return h+L('ก่อนจำหน่าย',['ทุกรายต้องได้ยาที่มี ICS แนะนำ MART: budesonide-formoterol 160/4.5 2 puffs วันละ 2 ครั้ง + 1 puff เมื่อมีอาการ (รวมไม่เกิน 12 puffs/วัน ก่อนต้องพบแพทย์)','ตรวจเทคนิคพ่นยา และให้ written action plan','นัดติดตามใน 2–7 วัน'])},
+
+copder(){
+const sp=v('spo'),ph=v('ph'),co=v('co2');
+const a=[gt(v('vas'),4.9),gt(v('rr'),23),gt(v('hr'),94),lt(sp,92)||c('drop'),gt(v('crp'),9.9)];
+const n=a.filter(Boolean).length,acid=ph!==null&&co!==null&&ph<7.35&&co>45,niv=ph!==null&&co!==null&&ph<=7.35&&co>=45;
+const miss=['vas','rr','hr','spo','crp'].filter(i=>v(i)===null).length;
+let h=c('arrest')?B('r','ภาวะคุกคามชีวิต: ประเมิน intubation และเข้า ICU'):acid?B('r','Severe (hypercapnia ร่วม acidosis)'):n>=3?B('o','Moderate ('+n+'/5 เกณฑ์) ตรวจ ABG'):miss>2?B('y','ข้อมูลยังไม่พอจัดความรุนแรง'):B('g','Mild ('+n+'/5 เกณฑ์)');
+if(miss&&miss<=2&&n<3&&!acid)h+='<p><small>ยังขาดข้อมูล อาจประเมินต่ำกว่าจริง</small></p>';
+if(niv&&!c('arrest'))h+=B('r','เข้าเกณฑ์ NIV (BiPAP) หากไม่มีข้อห้าม ตรวจ ABG ซ้ำใน 1–2 ชม.');
+const abx=niv||c('arrest')||(c('pur')&&c('vol'));
+return h+L('การรักษา',['SABA ± SAMA เช่น salbutamol 2.5 mg + ipratropium 0.5 mg NB ประเมินซ้ำและให้ตามอาการ','Controlled O₂ เป้าหมาย SpO₂ 88–92% (Venturi mask) ติดตาม ABG/VBG','Prednisolone 40 mg/วัน 5 วัน ในรายที่มีข้อบ่งชี้ (moderate/severe) โดย eosinophil ช่วยประกอบการตัดสินใจ',abx?'ให้ antibiotic 5 วัน เลือกตามข้อมูลเชื้อดื้อยาในพื้นที่':'ยังไม่เข้าเกณฑ์ antibiotic จากข้อมูลที่เลือก','ไม่แนะนำ methylxanthine เป็น routine'])+L('หาโรคอื่นที่คล้ายกันหรือเกิดร่วม',['Pneumonia, heart failure, PE, pneumothorax, ACS, arrhythmia','CXR, ECG, CBC, electrolytes ตามข้อบ่งชี้'])+L('ก่อนจำหน่าย',['เริ่มหรือปรับ long-acting bronchodilator โดยเร็ว ตรวจเทคนิคพ่นยา','เลิกบุหรี่ วัคซีน action plan และ pulmonary rehabilitation','นัดติดตามเร็วภายใน 1–4 สัปดาห์'])},
+
+asthmaopd(){
+const n=['q1','q2','q3','q4'].filter(c).length,st=v('step'),ex=v('ex')||0;
+const k=n===0?0:n<3?1:2;let h=B('gyo'[k],['Well controlled','Partly controlled','Uncontrolled'][k]+(ex?' และมีความเสี่ยง exacerbation':''));
+let to=st,why;
+if(!st){to=(n>=3||ex)?4:(c('q2')||c('q1'))?3:1;why='แนะนำขั้นเริ่มต้น (ยืนยันการวินิจฉัยด้วย spirometry ก่อนหากทำได้)'}
+else if(k===2||ex||k===1){if(!c('tech'))why='ตรวจเทคนิคพ่นยา adherence ปัจจัยกระตุ้น และโรคร่วมก่อน step up';else{to=Math.min(5,st+1);why='พิจารณา step up'}}
+else if(c('stable')&&st>1){to=st-1;why='พิจารณา step down และติดตาม ห้ามหยุด ICS'}else why='คงการรักษาเดิม';
+const rx=['','AIR: budesonide-formoterol 160/4.5 1 puff เมื่อมีอาการ','AIR: budesonide-formoterol 160/4.5 1 puff เมื่อมีอาการ','Low-dose MART: 1 puff วันละ 1–2 ครั้ง + 1 puff เมื่อมีอาการ','Medium-dose MART: 2 puffs วันละ 2 ครั้ง + 1 puff เมื่อมีอาการ','ส่งต่อผู้เชี่ยวชาญ: ประเมิน phenotype, เพิ่ม LAMA, พิจารณา high-dose ICS-LABA และ biologics'];
+return h+`<p>${why}</p>`+L('Track 1 (แนะนำ): Step '+(to===1||to===2?'1–2':to),[rx[to],to===5?'':'รวมทุก dose ไม่เกิน 12 puffs/วัน ก่อนต้องพบแพทย์'])+L('Track 2 (เมื่อไม่มี ICS-formoterol)',[['','ICS-SABA หรือ SABA ร่วมกับ ICS ทุกครั้ง','Low-dose ICS ทุกวัน + reliever','Low-dose ICS-LABA + reliever','Medium-dose ICS-LABA + reliever','ส่งต่อผู้เชี่ยวชาญ'][to],'ห้ามรักษาด้วย SABA อย่างเดียว'])+L('ทุกครั้งที่นัด',['Assess, Adjust, Review: อาการ ความเสี่ยง PEF/spirometry ผลข้างเคียง','Action plan, เลิกบุหรี่, วัคซีน','ทบทวนผลหลังปรับยาใน 2–3 เดือน'])},
+
+copdopd(){
+const m=v('mmrc'),cat=v('cat'),ex=v('ex'),e=v('eos'),cur=v('cur'),cb=c('cb'),f=v('fev');
+if(ex===null||(cur===0&&m===null&&cat===null))return B('y','กรอกจำนวน exacerbation และ mMRC หรือ CAT');
+const sym=gt(m,1)||gt(cat,9);const g=ex>=1?'E':sym?'B':'A';let r=[];
+const extra=()=>[cb&&lt(f,50)?'พิจารณา roflumilast (FEV1 <50% และ chronic bronchitis)':'','พิจารณา azithromycin โดยเฉพาะผู้ที่ไม่สูบบุหรี่แล้ว (ตรวจ QTc การได้ยิน และเชื้อดื้อยา)'];
+if(c('asth'))r=['มีลักษณะ asthma: ต้องได้ ICS เสมอ (เช่น LABA+LAMA+ICS) และรักษาตามแนวทาง asthma ด้วย ห้ามใช้ bronchodilator ออกฤทธิ์ยาวโดยไม่มี ICS'];
+else if(!cur)r=g==='E'?[e!==null&&e>=300?'พิจารณา LABA+LAMA+ICS':'LABA+LAMA','ถ้ายังไม่ทราบ eosinophil ให้ตรวจ']:g==='B'?['LABA+LAMA (แนะนำ single inhaler)']:['LAMA'];
+else if(ex>=1){
+if(cur===1)r=[gt(e,299)?'เปลี่ยนเป็น LABA+LAMA+ICS':'เพิ่มเป็น LABA+LAMA'];
+else if(cur===2)r=e===null?['ตรวจ blood eosinophil ก่อนตัดสินใจเพิ่ม ICS']:e>=100?['เพิ่มเป็น LABA+LAMA+ICS']:extra();
+else if(cur===3)r=[gt(e,99)?'เปลี่ยนเป็น LABA+LAMA+ICS':'เปลี่ยนเป็น LABA+LAMA'];
+else r=[...extra(),gt(e,299)?'ส่งผู้เชี่ยวชาญพิจารณา biologic: mepolizumab หรือ dupilumab (dupilumab เมื่อมี chronic bronchitis)':''];
+if(cur===4)r.push('ถ้ามี pneumonia หรือผลข้างเคียงจาก ICS ให้ประเมินการถอน ICS')}
+else if(cur===3)r=['LABA+ICS ไม่แนะนำใน COPD: พิจารณาเปลี่ยนเป็น LABA+LAMA'];
+else if(sym&&cur===1)r=['เพิ่มเป็น LABA+LAMA'];
+else r=sym?['คงยาเดิม ตรวจเทคนิคและอุปกรณ์ หาสาเหตุอื่นของอาการเหนื่อย พิจารณา ensifentrine หากมีใช้']:['คงยาเดิมหากควบคุมได้ดี'];
+const sp=v('spo');
+return B(g==='E'?'o':g==='B'?'y':'g','GOLD group '+g+(cur?' (ใช้ follow-up algorithm)':''))+L('แนวทางปรับยา',r)+(sp!==null&&sp<=88?B('r','SpO₂ ≤88%: ตรวจ ABG ประเมิน long-term O₂ therapy ในภาวะ stable'):'')+L('ดูแลร่วม',['ยืนยันด้วย post-bronchodilator FEV1/FVC <0.7','เลิกบุหรี่ และลดการสัมผัสควัน/มลพิษ','วัคซีน influenza, pneumococcal, COVID-19, RSV, Tdap, zoster ตามข้อบ่งชี้','Pulmonary rehabilitation (โดยเฉพาะ group B และ E)','ประเมินโรคหัวใจ และโรคร่วมอื่น'])}
+};
+const brands={'salbutamol + ipratropium':'Combivent','budesonide-formoterol':'Symbicort','laba+lama+ics':'Trelegy, Trimbow','laba+lama':'Spiolto, Anoro, Ultibro','ics-laba':'Seretide, Symbicort','salbutamol':'Ventolin','ipratropium':'Atrovent','lama':'Spiriva','roflumilast':'Daxas','azithromycin':'Zithromax','mepolizumab':'Nucala','dupilumab':'Dupixent'};
+function update(){const seen={};$('out').innerHTML=calc[d+s]().replace(/salbutamol \+ ipratropium|budesonide-formoterol|LABA\+LAMA\+ICS|LABA\+LAMA|ICS-LABA|salbutamol|ipratropium|\bLAMA\b|roflumilast|azithromycin|mepolizumab|dupilumab/gi,m=>{const k=m.toLowerCase();if(seen[k])return m;seen[k]=1;return m+' ['+brands[k]+']'})}
+function render(){
+$('nav').innerHTML=[['asthma','er','Asthma · ER'],['copd','er','COPD · ER'],['asthma','opd','Asthma · OPD'],['copd','opd','COPD · OPD']].map(x=>`<button aria-pressed="${x[0]===d&&x[1]===s}" onclick="d='${x[0]}';s='${x[1]}';render()">${x[2]}</button>`).join('')+'<button onclick="render()">ล้างข้อมูล</button>';
+$('in').innerHTML=forms[d+s];update()}
+$('in').addEventListener('input',update);render();
+</script></body></html>
